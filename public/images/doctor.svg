@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800" role="img" aria-label="Stylised portrait of the doctor">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.55" y2="1">
+      <stop offset="0%" stop-color="#F6EEE0"/>
+      <stop offset="55%" stop-color="#EBDFC9"/>
+      <stop offset="100%" stop-color="#DCCDB0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="36%" r="54%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coat" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#F8F5EE"/>
+      <stop offset="100%" stop-color="#E4DCCC"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0.3" y1="0.05" x2="0.75" y2="1">
+      <stop offset="0%" stop-color="#F0DCC3"/>
+      <stop offset="100%" stop-color="#DEC1A0"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#4C3A28"/>
+      <stop offset="100%" stop-color="#2A1E15"/>
+    </linearGradient>
+    <linearGradient id="blouse" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#33504E"/>
+      <stop offset="100%" stop-color="#213634"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="800" fill="url(#bg)"/>
+  <circle cx="320" cy="292" r="250" fill="url(#halo)"/>
+
+  <!-- concentric iris rings, echoing the site motif -->
+  <g fill="none" stroke="#C8A96A" stroke-opacity="0.32">
+    <circle cx="320" cy="296" r="214" stroke-width="1.4" stroke-dasharray="3 12"/>
+    <circle cx="320" cy="296" r="240" stroke-width="1" stroke-dasharray="30 16 4 16"/>
+  </g>
+
+  <!-- hair, back layer: shoulder length, falling either side of the face -->
+  <path d="M320 128c90 0 140 66 140 174 0 90-8 168-16 222-6 28-40 32-46 2-6-56-4-106-6-146H248c-2 40 0 90-6 146-6 30-40 26-46-2-8-54-16-132-16-222 0-108 50-174 140-174Z" fill="url(#hair)"/>
+
+  <!-- neck -->
+  <path d="M284 392h72v112c0 24-16 38-36 38s-36-14-36-38Z" fill="#DCBB98"/>
+  <path d="M284 392h72v32c-16 16-56 16-72 0Z" fill="#C9A47F" opacity="0.55"/>
+
+  <!-- coat -->
+  <path d="M112 800c0-140 68-212 208-238 140 26 208 98 208 238Z" fill="url(#coat)"/>
+  <!-- blouse beneath the lapels -->
+  <path d="M266 530c16 32 36 50 54 50s38-18 54-50c20 10 34 22 42 38-26 44-56 68-96 68s-70-24-96-68c8-16 22-28 42-38Z" fill="url(#blouse)"/>
+  <!-- lapels -->
+  <path d="M266 530 320 800H226c-6-90 4-172 40-270Z" fill="#FFFFFF" fill-opacity="0.74"/>
+  <path d="M374 530 320 800h94c6-90-4-172-40-270Z" fill="#FFFFFF" fill-opacity="0.74"/>
+  <path d="M266 530c16 32 36 50 54 50s38-18 54-50" fill="none" stroke="#D3CABA" stroke-width="2.2"/>
+  <!-- small gold lapel pin -->
+  <circle cx="410" cy="668" r="10" fill="none" stroke="#C8A96A" stroke-width="2.8"/>
+  <circle cx="410" cy="668" r="3.4" fill="#C8A96A"/>
+
+  <!-- face -->
+  <path d="M222 296c0-70 40-110 98-110s98 40 98 110c0 60-26 108-60 132-14 10-62 10-76 0-34-24-60-72-60-132Z" fill="url(#skin)"/>
+
+  <!-- hair, front sweep -->
+  <path d="M222 294c-4-78 40-122 98-122s100 44 98 120c-4-38-22-64-46-74-28 30-84 40-120 26-16 10-26 28-30 50Z" fill="url(#hair)"/>
+
+  <!-- brows -->
+  <g stroke="#3E2E20" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.9">
+    <path d="M260 280c12-8 30-8 42-2"/>
+    <path d="M338 278c12-6 30-6 42 2"/>
+  </g>
+
+  <!-- eyes -->
+  <g>
+    <path d="M256 306c12-15 30-15 42 0-12 14-30 14-42 0Z" fill="#FFFDF8"/>
+    <circle cx="277" cy="306" r="9" fill="#57432B"/>
+    <circle cx="277" cy="306" r="4" fill="#17120A"/>
+    <circle cx="274" cy="303" r="2.6" fill="#FFFFFF" opacity="0.95"/>
+    <path d="M256 306c12-15 30-15 42 0" fill="none" stroke="#31241A" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+  <g>
+    <path d="M342 306c12-15 30-15 42 0-12 14-30 14-42 0Z" fill="#FFFDF8"/>
+    <circle cx="363" cy="306" r="9" fill="#57432B"/>
+    <circle cx="363" cy="306" r="4" fill="#17120A"/>
+    <circle cx="360" cy="303" r="2.6" fill="#FFFFFF" opacity="0.95"/>
+    <path d="M342 306c12-15 30-15 42 0" fill="none" stroke="#31241A" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- cheeks -->
+  <ellipse cx="256" cy="348" rx="20" ry="12" fill="#D79579" opacity="0.2"/>
+  <ellipse cx="384" cy="348" rx="20" ry="12" fill="#D79579" opacity="0.2"/>
+
+  <!-- nose + mouth -->
+  <path d="M320 322c2 20 0 30-8 36" fill="none" stroke="#C39A72" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M300 384c8-6 32-6 40 0-8 12-32 12-40 0Z" fill="#B87461" opacity="0.9"/>
+  <path d="M300 384c8-4 32-4 40 0" fill="none" stroke="#9C5A48" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- delicate gold spectacles -->
+  <g fill="none" stroke="#C8A96A" stroke-width="3.4" opacity="0.95">
+    <rect x="240" y="284" width="76" height="44" rx="20"/>
+    <rect x="324" y="284" width="76" height="44" rx="20"/>
+    <path d="M316 302c3-6 5-6 8 0M240 298l-20 8M400 298l20 8"/>
+  </g>
+</svg>
